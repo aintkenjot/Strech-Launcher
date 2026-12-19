@@ -22,51 +22,48 @@
 
 ---
 
-## 📸 Interface & Feature Tour
+## Interface & Feature Tour
 
 <p align="center">
-  <img src="pictures/preview.png" alt="Stretch Launcher Feature Tour" width="800"/>
+  <img src="stretch-gui/preview.png" alt="Stretch Launcher Feature Tour" width="800"/>
 </p>
 
-Here is how each section of the application works:
+Here is how each section of the app works:
 
 1. **Resolution Selector**
-   - **Preset Dropdown**: Instantly pick standard stretched aspect ratios such as **1024×768 (4:3 Classic Stretch)** or 800×600.
-   - **Custom Resolution Input**: Manually type in any specific resolution (e.g., `900x768`) to stretch exactly how you like.
+   - Pick classic stretched presets like `1024x768 (4:3)` or `800x600`.
+   - Type any custom resolution (e.g., `900x768`) in the custom box.
 
 2. **Launch or Add App**
-   - **Browse**: Find your game executable or script easily with a file picker.
-   - **Custom Commands**: Type direct commands or paths directly into the input field.
-   - **Quick Launch Naming**: Give your game a custom button name before saving.
+   - Click **Browse** to pick a game executable or script, or type a command directly.
+   - Give it a custom button name and click **+ Save** to add it to Quick Launch.
 
 3. **Quick Launch**
-   - **1-Click Launch**: Launches your saved games immediately using your selected resolution.
-   - **Local Storage**: Automatically saves games to `saved_apps.json` so they're waiting for you next time.
-   - **Management**: Right-click any custom app entry to remove it from the list.
+   - Launch saved games in 1 click using your selected resolution.
+   - Saved locally in `saved_apps.json` — right-click any custom app to remove it.
 
 4. **Steam Integration**
-   - **Launch Options Generator**: Generates the exact `gamescope` parameters needed for Steam.
-   - **Copy Button**: Copies the arguments to your clipboard so you can paste them straight into Steam → Properties → Launch Options.
+   - Click **Copy Steam Launch Option** to grab the exact `gamescope` args for Steam → Properties → Launch Options.
 
 5. **Status Bar**
-   - **Real-Time Indicators**: Shows whether Gamescope is active, native monitor resolution detection (`1366x768 native`), and readiness status.
+   - Shows gamescope state, native monitor resolution (`1366x768 native`), and ready status.
 
 ---
 
-## ⚡ Quick Start (Standalone Binary)
+## Quick Start (Standalone Binary)
 Download `stretch_gui` from the [Latest Release (v0.5.0)](https://github.com/aintkenjot/Strech-Launcher/releases/latest), then run:
 
     cd ~/Downloads
     chmod +x stretch_gui
     ./stretch_gui
 
-*(Tip: After making it executable, you can also just double-click `stretch_gui` in your file manager.)*
+*(Tip: After running `chmod +x`, you can also just double-click `stretch_gui` in your file manager.)*
 
 ---
 
 ## Running from Source
 
-    git clone [https://github.com/aintkenjot/Strech-Launcher.git](https://github.com/aintkenjot/Strech-Launcher.git)
+    git clone https://github.com/aintkenjot/Strech-Launcher.git
     cd Strech-Launcher/stretch-gui
     python -m venv venv
     ./venv/bin/pip install customtkinter
