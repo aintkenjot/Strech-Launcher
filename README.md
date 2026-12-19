@@ -1,6 +1,7 @@
 # Stretch Launcher
 <div align="center">
-  <img src="icon.png" alt="Stretch Launcher Logo" width="160"/>
+ 
+  <img src="stretch-gui/icon.png" alt="Stretch Launcher Logo" width="160"/>
 
   <h1>Stretch Launcher</h1>
 
