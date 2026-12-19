@@ -1,6 +1,4 @@
-# Stretch Launcher
 <div align="center">
- 
   <img src="stretch-gui/icon.png" alt="Stretch Launcher Logo" width="160"/>
 
   <h1>Stretch Launcher</h1>
@@ -22,18 +20,13 @@
   </p>
 </div>
 
-Initial commit
-Minimal flat-monochrome GUI wrapper for `gamescope` stretched resolution on Linux.
-
-Built and tested on CachyOS / Hyprland. Auto-detects native screen resolution and saves custom quick-launch apps locally.
-
 ---
 
 ## Features
-- **No terminal commands** — pick your game, pick your resolution, and launch.
+- **No terminal commands** — pick your game, pick your res, and hit launch.
 - **Gamescope wrapper** — runs games in crisp stretched resolution without black bars.
-- **Saved apps list** — remembers your favorite games locally in `saved_apps.json`.
-- **Standalone binary** — download and run directly from Releases without setting up Python.
+- **Saved apps list** — keeps your games saved locally in `saved_apps.json`.
+- **Standalone binary** — download and run straight from Releases, no Python setup needed.
 
 ---
 
@@ -44,32 +37,21 @@ Built and tested on CachyOS / Hyprland. Auto-detects native screen resolution an
 ---
 
 ## Quick Start (Standalone Binary)
-1. Download `stretch_gui` from the [**Latest Release (v0.5.0)**](https://github.com/aintkenjot/Strech-Launcher/releases/latest).
-2. Open a terminal in your `Downloads` folder:
-   ```bash
-   cd ~/Downloads
-   
-3. Make it executable and run it:
+Download `stretch_gui` from the [**Latest Release (v0.5.0)**](https://github.com/aintkenjot/Strech-Launcher/releases/latest), then run:
 
+```bash
+cd ~/Downloads
 chmod +x stretch_gui
 ./stretch_gui
 
+Tip: after running chmod +x, you can also just double-click stretch_gui in your file manager.)
+
 Running from Source
 git clone [https://github.com/aintkenjot/Strech-Launcher.git](https://github.com/aintkenjot/Strech-Launcher.git)
-cd Strech-Launcher
+cd Strech-Launcher/stretch-gui
 python -m venv venv
 ./venv/bin/pip install customtkinter
 ./venv/bin/python stretch_gui.py
 Contributing / Issues
 
-Found a bug or want a feature? Open an Issue or pull request.
-
-You can also add a `.gitignore` file directly on GitHub (**Add file → Create new file**, name it `.gitignore`) with:
-```gitignore
-venv/
-build/
-dist/
-*.spec
-*.save
-saved_apps.json
-__pycache__/
+Found a bug or want to suggest a feature? Open an Issue or submit a pull request.
