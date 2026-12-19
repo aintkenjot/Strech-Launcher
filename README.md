@@ -54,9 +54,26 @@ Here is how each section of the application works:
 ---
 
 ## ⚡ Quick Start (Standalone Binary)
-Download `stretch_gui` from the [**Latest Release (v0.5.0)**](https://github.com/aintkenjot/Strech-Launcher/releases/latest), then run:
+Download `stretch_gui` from the [Latest Release (v0.5.0)](https://github.com/aintkenjot/Strech-Launcher/releases/latest), then run:
 
-```bash
-cd ~/Downloads
-chmod +x stretch_gui
-./stretch_gui
+    cd ~/Downloads
+    chmod +x stretch_gui
+    ./stretch_gui
+
+*(Tip: After making it executable, you can also just double-click `stretch_gui` in your file manager.)*
+
+---
+
+## Running from Source
+
+    git clone [https://github.com/aintkenjot/Strech-Launcher.git](https://github.com/aintkenjot/Strech-Launcher.git)
+    cd Strech-Launcher/stretch-gui
+    python -m venv venv
+    ./venv/bin/pip install customtkinter
+    ./venv/bin/python stretch_gui.py
+
+---
+
+## Requirements
+- Linux (tested on CachyOS / Arch Linux)
+- [gamescope](https://github.com/ValveSoftware/gamescope) installed
