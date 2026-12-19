@@ -25,7 +25,7 @@
 ## Interface & Feature Tour
 
 <p align="center">
-  <img src="stretch-gui/preview.png" alt="Stretch Launcher Feature Tour" width="800"/>
+  <img src="pictures/preview.png" alt="Stretch Launcher Feature Tour" width="800"/>
 </p>
 
 Here is how each section of the app works:
@@ -58,6 +58,24 @@ Download `stretch_gui` from the [Latest Release (v0.5.0)](https://github.com/ain
     ./stretch_gui
 
 *(Tip: After running `chmod +x`, you can also just double-click `stretch_gui` in your file manager.)*
+
+---
+
+## Add to App Menu (Super Key)
+To make Stretch Launcher show up in your app launcher (Hyprland, GNOME, KDE, etc.), create a `.desktop` shortcut:
+
+    cat << EOF > ~/.local/share/applications/stretch-launcher.desktop
+    [Desktop Entry]
+    Name=Stretch Launcher
+    Comment=Minimal gamescope GUI launcher for stretched resolution
+    Exec=$HOME/Strech-Launcher/stretch-gui/venv/bin/python $HOME/Strech-Launcher/stretch-gui/stretch_gui.py
+    Icon=$HOME/Strech-Launcher/stretch-gui/icon.png
+    Terminal=false
+    Type=Application
+    Categories=Game;Utility;
+    EOF
+
+*(If you're using the standalone binary instead of Python, replace the `Exec=` line with the path to your `stretch_gui` file, like `/home/yourname/Downloads/stretch_gui`.)*
 
 ---
 
