@@ -48,4 +48,28 @@ Built and tested on CachyOS / Hyprland. Auto-detects native screen resolution an
 2. Open a terminal in your `Downloads` folder:
    ```bash
    cd ~/Downloads
+   
+3. Make it executable and run it:
 
+chmod +x stretch_gui
+./stretch_gui
+
+Running from Source
+git clone [https://github.com/aintkenjot/Strech-Launcher.git](https://github.com/aintkenjot/Strech-Launcher.git)
+cd Strech-Launcher
+python -m venv venv
+./venv/bin/pip install customtkinter
+./venv/bin/python stretch_gui.py
+Contributing / Issues
+
+Found a bug or want a feature? Open an Issue or pull request.
+
+You can also add a `.gitignore` file directly on GitHub (**Add file → Create new file**, name it `.gitignore`) with:
+```gitignore
+venv/
+build/
+dist/
+*.spec
+*.save
+saved_apps.json
+__pycache__/
