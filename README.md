@@ -27,12 +27,25 @@ Minimal flat-monochrome GUI wrapper for `gamescope` stretched resolution on Linu
 
 Built and tested on CachyOS / Hyprland. Auto-detects native screen resolution and saves custom quick-launch apps locally.
 
-## Requirements
-- Python 3
-- `gamescope`
-- `customtkinter` (`pip install customtkinter` or your distro package)
-- Optional: `kdialog` or `zenity` for native file pickers (falls back to `tkinter`)
+---
 
-## Usage
-```bash
-python stretch_gui.py
+## Features
+- **No terminal commands** — pick your game, pick your resolution, and launch.
+- **Gamescope wrapper** — runs games in crisp stretched resolution without black bars.
+- **Saved apps list** — remembers your favorite games locally in `saved_apps.json`.
+- **Standalone binary** — download and run directly from Releases without setting up Python.
+
+---
+
+## Requirements
+- Linux (tested on CachyOS / Arch Linux)
+- [`gamescope`](https://github.com/ValveSoftware/gamescope) installed
+
+---
+
+## Quick Start (Standalone Binary)
+1. Download `stretch_gui` from the [**Latest Release (v0.5.0)**](https://github.com/aintkenjot/Strech-Launcher/releases/latest).
+2. Open a terminal in your `Downloads` folder:
+   ```bash
+   cd ~/Downloads
+
